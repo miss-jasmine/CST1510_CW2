@@ -58,3 +58,5 @@ with delete_tab:
             st.success("Deleted.")
         else:
             st.error("No row has that id.")
+
+conn.close()
