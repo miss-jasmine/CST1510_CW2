@@ -1,6 +1,6 @@
 # CST1510_CW2
 
-````
+
 # Global COVID-19 Data Explorer
 
 Interactive web application that fetches live global COVID-19 statistics, stores them in a local SQLite database and lets authenticated users search, read, manage and query the dataset with an AI assistant. This is designed for student, researchers and public health analysts who want a self sufficient and clean dashboard to explore pandemic metrics.
@@ -26,4 +26,3 @@ To use the Ask AI page, copy `.streamlit/secrets.toml.example` to `.streamlit/se
 | `load_data.py` | copies it into the database |
 | `main.py`, `pages/` | the Streamlit app |
 | `app_model/` | the code: database, users, data, login state, AI |
-````
